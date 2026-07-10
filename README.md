@@ -23,7 +23,7 @@ A dynamic, full-stack Software Engineer with expertise in building scalable appl
 > 💡 **What sets me apart:** I understand the entire software development lifecycle — **designing, building, and shipping features that work flawlessly at scale**. From backend systems to AI-powered features to polished frontends, I build clean, production-ready software end-to-end.
 
 📍 **Location:** Seattle, WA
-🎯 **Seeking:** Summer 2026 Software Engineering | AI Engineering | Full-Stack Development Internship opportunities
+🎯 **Seeking:** Fall 2026 Software Engineering | AI Engineering | Full-Stack Development Internship opportunities
 
 ---
 
@@ -88,6 +88,38 @@ Rajiv Gandhi Proudyogiki Vishwavidyalaya, India
 ---
 
 ## 🚀 Featured Projects
+
+---
+
+### 🏥 MedBridge — AI Prior Authorization Agent
+**Tech Stack:** FastAPI · Python 3.11 · Groq (LLaMA 3.3-70B) · React · Vite · EDI 278
+
+🔗 [GitHub Repo](https://github.com/kneha07/MedBridge-AI-Prior-Authorization-Agent)
+
+🏆 **1st Place Winner** — AI Agents Hackathon, hosted by OSS4AI in collaboration with Beta Fund and Gravitational Ventures. Built solo in 36 hours.
+
+An AI agent that automates healthcare prior authorization end-to-end — scanning payer policies, analyzing medical records, submitting via EDI 278, and auto-drafting appeals on denial. Built to attack the **$19.7B annual administrative burden** U.S. healthcare carries for a process that still runs on fax machines.
+
+**Key Highlights:**
+- 🤖 **Real agentic tool-use loop** — the LLM decides which tool to call next, observes the result, and continues until the workflow completes (no hardcoded sequences)
+- 🔄 **6-tool end-to-end workflow** — policy scanning → medical record analysis → form filling (96% completeness) → EDI 278 submission → status tracking → auto-appeal drafting
+- 📝 **Denial auto-appeal** — reads the denial code, pulls supporting clinical evidence, and generates a CMS-compliant appeal letter in seconds (a 2–3 day manual process compressed to real time)
+- 🏥 **HIPAA-aware, CMS 2026 compliant** across 5 payers — Aetna, BCBS, UHC, Cigna, Humana — covering ~60% of the U.S. insured population
+- ⚡ Built and shipped solo in 36 hours, from problem framing to a working demo
+
+> 💬 *"Tackles a massive, well-defined problem with genuine agentic design... the denial → auto-appeal flow demonstrates product thinking beyond the happy path."* — Hackathon Judge
+
+```
+React Frontend (Vite)
+        ↓ HTTP + polling
+FastAPI Backend
+        ↓
+Agentic Runner (Groq · LLaMA 3.3-70B)
+   LLM → tool_use → observe → repeat
+        ↓
+Healthcare Vertical (6 tools)
+   EDI 278 · CMS 2026 · HIPAA-aware
+```
 
 ---
 
@@ -254,7 +286,7 @@ Query  → FAISS similarity search
 ---
 
 <p align="center">
-  💼 <b>Open to:</b> Software Engineer | AI Engineer | Full-Stack Developer Internships (Summer 2026)
+  💼 <b>Open to:</b> Software Engineer | AI Engineer | Full-Stack Developer Internships (Fall 2026)
 </p>
 
 <p align="center">
