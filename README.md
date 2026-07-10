@@ -1,7 +1,7 @@
 # Hi there, I'm Neha Kumari! 👋
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6C63FF&center=true&vCenter=true&width=750&lines=Software+Engineer+%7C+QA+Engineer+%7C+SDET;MS+in+Computer+Software+Engineering+%40+NEU;Building+Scalable%2C+Testable%2C+Production-Ready+Software;From+Code+to+Quality+%E2%80%94+I+Do+Both+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6C63FF&center=true&vCenter=true&width=750&lines=Software+Engineer+%7C+AI+Engineer+%7C+Full-Stack+Developer;MS+in+Computer+Software+Engineering+%40+NEU;Building+Scalable%2C+Intelligent%2C+Production-Ready+Software;From+Idea+to+Deployment+%E2%80%94+I+Do+It+All+%F0%9F%9A%80" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -18,12 +18,12 @@
 
 I am a graduate student at Northeastern University, pursuing a Master's in Computer Software Engineering, where I am deepening my expertise in software engineering, cloud architecture, and intelligent systems — backed by professional experience across finance, insurance, and healthcare sectors.
 
-A dynamic and quality-driven Software Engineer with expertise in software development, test automation, and AI-integrated systems. Passionate about delivering software that is not just functional — but **maintainable, testable, and built to scale**. My experience spans software engineering, test-driven development (TDD), end-to-end quality assurance, and AI-powered application development.
+A dynamic, full-stack Software Engineer with expertise in building scalable applications, AI-integrated systems, and cloud-native architectures. Passionate about delivering software that is not just functional — but **maintainable, testable, and built to scale**. My experience spans full-stack development, AI-powered application engineering, and end-to-end software delivery.
 
-> 💡 **What sets me apart:** I understand the entire software development lifecycle from both perspectives — **building features AND ensuring they work flawlessly at scale**. Having worked extensively with test automation and quality assurance, I know how to write code that's not just functional, but **clean, testable, and production-ready**.
+> 💡 **What sets me apart:** I understand the entire software development lifecycle — **designing, building, and shipping features that work flawlessly at scale**. From backend systems to AI-powered features to polished frontends, I build clean, production-ready software end-to-end.
 
 📍 **Location:** Seattle, WA
-🎯 **Seeking:** Summer 2026 Software Engineering | QA Engineering | Test Engineering | SDET Internship opportunities
+🎯 **Seeking:** Summer 2026 Software Engineering | AI Engineering | Full-Stack Development Internship opportunities
 
 ---
 
@@ -59,7 +59,7 @@ Rajiv Gandhi Proudyogiki Vishwavidyalaya, India
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![WebSocket](https://img.shields.io/badge/WebSocket-010101?style=for-the-badge&logo=socketdotio&logoColor=white)
 
-### Testing & Automation
+### AI & Automation Tools
 ![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
 ![Cucumber](https://img.shields.io/badge/Cucumber-23D96C?style=for-the-badge&logo=cucumber&logoColor=white)
@@ -202,10 +202,10 @@ Query  → FAISS similarity search
 
 ## 💼 Professional Experience
 
-### 🏢 Software Developer Engineer in Test
+### 🏢 Software Engineer
 **HCL America (Client: BECU)** | Seattle, WA | *Jul 2024 – Apr 2025*
 
-- 🏗️ Developed scalable test automation infrastructure using **Selenium WebDriver (Java)** for 2 enterprise applications in a **cloud-native microservices architecture**
+- 🏗️ Developed scalable automation infrastructure using **Selenium WebDriver (Java)** for 2 enterprise applications in a **cloud-native microservices architecture**
 - ⚙️ Established cloud instances using **Terraform** (IaC) and set up **Jenkins** CI/CD pipelines to automate deployment workflows across distributed engineering teams
 - ✅ Validated **REST APIs** with Postman and executed **SQL** database testing across **100+ business requirements**
 
@@ -219,7 +219,7 @@ Query  → FAISS similarity search
 
 ---
 
-### 🏢 Software Engineer in Test
+### 🏢 Software Engineer
 **Deloitte** | Hyderabad, India | *Jul 2018 – Jan 2020*
 
 - 🏗️ Built a **scalable automation framework** from scratch using **Java/Selenium** with **behavior-driven development (BDD)**; collaborated on code reviews and created internal productivity tools across **3 projects**
@@ -254,7 +254,7 @@ Query  → FAISS similarity search
 ---
 
 <p align="center">
-  💼 <b>Open to:</b> Software Engineer | QA Engineer | Test Engineer | SDET Internships (Summer 2026)
+  💼 <b>Open to:</b> Software Engineer | AI Engineer | Full-Stack Developer Internships (Summer 2026)
 </p>
 
 <p align="center">
