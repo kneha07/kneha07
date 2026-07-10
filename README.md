@@ -91,7 +91,7 @@ Rajiv Gandhi Proudyogiki Vishwavidyalaya, India
 
 ---
 
-### 🏥 MedBridge — AI Prior Authorization Agent
+### 🏥 MedBridge — AI Prior Authorization Agent | Hackathon 1st Place Winner
 **Tech Stack:** FastAPI · Python 3.11 · Groq (LLaMA 3.3-70B) · React · Vite · EDI 278
 
 🔗 [GitHub Repo](https://github.com/kneha07/MedBridge-AI-Prior-Authorization-Agent)
