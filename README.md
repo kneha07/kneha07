@@ -244,7 +244,7 @@ Query  → FAISS similarity search
 ---
 
 ### 🏢 Software Engineer
-**Sapiens** | Bangalore, India | *May 2021 – Jan 2023*
+**Sapiens** | Bangalore, India | *May 2021 – Dec 2022*
 
 - 🔧 Built a **Java** automation framework with **TestNG and Page Object Model** embedded into a **CI/CD pipeline**, achieving **80% regression coverage**
 - 🤝 Partnered with cross-functional **Agile** teams to surface edge cases, resolve defects via **Jira**, and coached 2 junior engineers in SDLC best practices
@@ -252,7 +252,7 @@ Query  → FAISS similarity search
 ---
 
 ### 🏢 Software Engineer
-**Deloitte** | Hyderabad, India | *Jul 2018 – Jan 2020*
+**Deloitte** | Hyderabad, India | 
 
 - 🏗️ Built a **scalable automation framework** from scratch using **Java/Selenium** with **behavior-driven development (BDD)**; collaborated on code reviews and created internal productivity tools across **3 projects**
 - 📝 Authored and maintained technical documentation; applied **object-oriented design** principles to identify edge cases, debug issues, and deliver reliable software across **Agile** sprints
