@@ -201,6 +201,34 @@ A full-stack AI plant care platform with multimodal plant identification, real-t
 
 ---
 
+### 🛍️ AI Deal Hunter — Agentic Shopping & Price-Intelligence Agent
+**Tech Stack:** Python · FastAPI · Amazon Bedrock · Apify · Box
+
+🔗 [GitHub Repo](https://github.com/kneha07/AI-Deal-Hunter-Agent)
+
+Built at the CascadiaJS Hackathon as part of a 3-person team — an agentic assistant that hunts down the best deals across the web and turns scattered listings into a single, ranked recommendation.
+
+**Key Highlights:**
+- 🤖 **Amazon Bedrock-powered reasoning** — the agent plans searches, evaluates listings, and ranks deals against user intent
+- 🕸️ **Apify-driven web scraping pipeline** for live product and pricing data across multiple retail sources
+- 📦 **Box integration** for storing and organizing extracted deal data and generated reports
+- ⚡ **FastAPI backend** orchestrating the scrape → analyze → rank → recommend workflow
+- 👥 Built collaboratively as a team of 3 under hackathon time constraints
+
+```
+User Query
+        ↓
+FastAPI Backend
+        ↓
+Apify Scrapers → Live Listings
+        ↓
+Amazon Bedrock Agent (plan → evaluate → rank)
+        ↓
+Box (storage) → Ranked Deal Recommendations
+```
+
+---
+
 ### 🧠 DocuMind — AI Document Intelligence Platform
 **Tech Stack:** Spring Boot · React · MongoDB · AWS S3 · Kafka · Claude API · FAISS · Apache Tika · Kubernetes · Docker
 
