@@ -30,7 +30,7 @@ A dynamic, full-stack Software Engineer with expertise in building scalable appl
 ## 🎓 Education
 
 **Master of Science in Computer Software Engineering - Information Systems**
-Northeastern University, Seattle | *Sep 2025 - May 2027* | **GPA: 4.0/4.0**
+Northeastern University, Seattle | *2025 - 2027* | **GPA: 4.0/4.0**
 
 **Relevant Coursework:** Object-Oriented Design, Data Structures & Algorithms, Web Development, Software Engineering
 
