@@ -16,7 +16,7 @@
 
 🎓 **MS in Computer Software Engineering** @ Northeastern University (GPA: 4.0/4.0)
 
-I am a graduate student at Northeastern University, pursuing a Master's in Computer Software Engineering, where I am deepening my expertise in software engineering, cloud architecture, and intelligent systems — backed by professional experience across finance, insurance, and healthcare sectors.
+I am a graduate student at Northeastern University, pursuing a Master's in Computer Software Engineering, where I am deepening my expertise in software engineering, cloud architecture, and intelligent systems 
 
 A dynamic, full-stack Software Engineer with expertise in building scalable applications, AI-integrated systems, and cloud-native architectures. Passionate about delivering software that is not just functional — but **maintainable, testable, and built to scale**. My experience spans full-stack development, AI-powered application engineering, and end-to-end software delivery.
 
