@@ -125,6 +125,8 @@ Change control for AI agents on telecom networks: digital-twin testing, default-
 
 🏆 **1st Place Winner** — AI Agents Hackathon, hosted by OSS4AI in collaboration with Beta Fund and Gravitational Ventures. Built solo; this repository extends that prototype as a course project (INFO 7375, Northeastern).
 
+🎓 **Selected for the VIP Showcase at Northeastern University.**
+
 Prior authorization drafted in minutes, with cited policy evidence. A person approves before anything is sent. MedBridge reads the payer's own published policies, checks the patient's record against them, and drafts the request and, after a denial, an appeal — with the order of steps enforced in code, not only in the prompt.
 
 **Key Highlights:**
