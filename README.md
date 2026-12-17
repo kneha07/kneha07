@@ -123,140 +123,45 @@ Healthcare Vertical (6 tools)
 
 ---
 
-### 🎵 SoundAgent — Agentic AI Music Recommender
-**Tech Stack:** Python · FastAPI · React · Claude API · RAG · FAISS · Streamlit · Docker
+---
 
-🔗 [GitHub Repo](https://github.com/kneha07/SoundAgent-Agentic-AI-Music-Recommender-)
+### 🔥 Pilot Light — Voice AI Incident Response Agent | Hackathon 1st Place Winner
+**Tech Stack:** Amazon Nova 2 Sonic · Amazon Connect · AWS Lambda · SSM · Box AI · FastAPI
 
-An agentic AI music recommendation system that understands natural language — tell it your mood, context, and vibe, and it curates a personalized playlist with AI-powered reasoning.
+🔗 [GitHub Repo](https://github.com/kneha07/Pilot-Light)
+
+🏆 **1st Place Winner** — AWS × Box Agentic Enterprise AI Hackathon
+
+Always on. Ignites when production breaks. Pilot Light phones the on-call engineer, briefs them by voice, runs approved fixes only after verbal confirmation, and records every step in Box.
 
 **Key Highlights:**
-- 🤖 **Claude API** parses natural language into structured preferences via Pydantic schema
-- 🎯 **12-dimensional weighted scoring engine** across mood, energy, and genre dimensions
-- 🔄 **Multi-step agentic workflow** — intent parsing → retrieval → scoring → validation → explanation
-- 📊 **87% recommendation confidence** with mood/context alignment validation
-- 🎧 **5 specialized profiles** — study, party, workout, relax, night
-- ✅ **Reliability harness** with synthetic test cases — 3/4 alignment cases passed
-- ⚡ **Prompt caching** to reduce API latency and token cost
-
-```
-Natural Language Request
-        ↓
-Claude Intent Parser (Pydantic Schema)
-        ↓
-RAG Candidate Retriever
-        ↓
-12-Dimensional Scoring Engine
-        ↓
-Diversity Filter + Validation
-        ↓
-Confidence Score + Claude Explanation
-        ↓
-Curated Playlist Output
-```
+- 📞 **Voice-first incident response** — the on-call engineer gets a call and a briefing instead of having to dig through dashboards
+- ✅ **Safe by design** — only allowlisted fixes run, and only after a spoken "confirm"
+- 🗂️ **Audited end to end** — transcript, timeline, and postmortem are recorded in Box, with the fix opened as a GitHub pull request
 
 ---
 
-### 🐦 Relay – Full-Stack Twitter Clone
-**Tech Stack:** Go · Next.js · TypeScript · PostgreSQL · Redis · WebSockets · Kubernetes · AWS (EKS, RDS, ElastiCache, S3, CloudFront) · Claude API · Docker · Tailwind CSS
+### 🛡️ Pre-Mortem — Change Control for AI Agents on Telecom Networks | Hackathon 3rd Prize Winner
 
-🔗 [GitHub Repo](https://github.com/kneha07/Relay-Real-Time-Social-Media-Platform)
+🏆 **3rd Prize Winner** — Breaking Barriers Hackathon @ FYUZ26 (AWS × FYUZ 2026), with Team 32 (Northeastern University)
 
-A production-grade, full-stack social media platform built from the ground up — backend, frontend, infrastructure, and AI features all implemented independently.
-
-**Key Highlights:**
-- ⚡ **40% latency reduction** via Redis + AWS ElastiCache caching layer
-- 🔌 **1,000+ concurrent WebSocket connections** for real-time notifications (likes, follows, replies, mentions)
-- 🤖 **Claude API** powers a hybrid feed ranking algorithm blending content quality, recency decay, and engagement signals
-- 🗄️ **PostgreSQL** with GIN full-text indexes and denormalized counts for read performance
-- ☁️ **AWS EKS** with Kubernetes HPA, RDS, ElastiCache, S3 + CloudFront for media delivery
-- 🔐 JWT authentication + bcrypt hashing for secure multi-user access
-
-```
-Go REST API → PostgreSQL + Redis → WebSocket Hub
-     ↓               ↓                  ↓
-JWT Auth      ElastiCache Cache    1000+ clients
-     ↓               ↓                  ↓
-Claude API    Feed Ranking Algo    Real-time alerts
-     ↓
-AWS EKS + Kubernetes HPA
-```
+Change control for AI agents on telecom networks: digital-twin testing, default-deny policy checks, prompt-injection screening, human approval, and replayable trace IDs.
 
 ---
 
-### 🌿 Plantopia — AI-Powered Plant Care Platform
-**Tech Stack:** React · Node.js · PostgreSQL · Redis · WebSocket · Claude API · Docker · React Native · WebXR · GitHub Actions
+### 🤖 FleetGuard — encrypted predictive maintenance for robot fleets | Hackathon 1st Place Winner
+**Tech Stack:** OpenFHE (CKKS) · Niobium Fog™ FPGA · Python
 
-🔗 [GitHub Repo](https://github.com/kneha07/Plantopia-AI-Powered-Plant-Care-Platform)
+🔗 [GitHub Repo](https://github.com/alwin-eldhose/niobium-hackathon-app)
 
-A full-stack AI plant care platform with multimodal plant identification, real-time care alerts, and AR visualization.
+🏆 **1st Place Winner** — Niobium × Redapt Encrypted Compute Hackathon
 
-**Key Highlights:**
-- 🔐 **Secure multi-user REST API** with JWT authentication, bcrypt hashing, PostgreSQL + Redis caching
-- 🤖 **Claude API** across 4 AI endpoints — plant identification, health diagnosis with confidence scoring (0–100%), persistent chatbot memory, and real-time WebSocket push alerts
-- 📱 **Cross-platform React Native + Expo** mobile app with camera-based diagnosis
-- 🌐 **WebXR/AR visualization** using ARCore/ARKit for immersive plant viewing
-- 🐳 **Dockerized** full stack with GitHub Actions CI/CD pipeline and integration test coverage
-- 🌱 Plant catalog management across **12+ species** with watering schedule automation
-
----
-
-### 🛍️ AI Deal Hunter — Agentic Shopping & Price-Intelligence Agent
-**Tech Stack:** Python · FastAPI · Amazon Bedrock · Apify · Box
-
-🔗 [GitHub Repo](https://github.com/kneha07/AI-Deal-Hunter-Agent)
-
-Built at the CascadiaJS Hackathon as part of a 3-person team — an agentic assistant that hunts down the best deals across the web and turns scattered listings into a single, ranked recommendation.
+An AI vendor predicts which robots will fail, without ever seeing the fleet's data. The operator encrypts its telemetry and keeps the only key; the vendor's failure model runs on the ciphertext on the Niobium Fog™, and only encrypted scores come back.
 
 **Key Highlights:**
-- 🤖 **Amazon Bedrock-powered reasoning** — the agent plans searches, evaluates listings, and ranks deals against user intent
-- 🕸️ **Apify-driven web scraping pipeline** for live product and pricing data across multiple retail sources
-- 📦 **Box integration** for storing and organizing extracted deal data and generated reports
-- ⚡ **FastAPI backend** orchestrating the scrape → analyze → rank → recommend workflow
-- 👥 Built collaboratively as a team of 3 under hackathon time constraints
-
-```
-User Query
-        ↓
-FastAPI Backend
-        ↓
-Apify Scrapers → Live Listings
-        ↓
-Amazon Bedrock Agent (plan → evaluate → rank)
-        ↓
-Box (storage) → Ranked Deal Recommendations
-```
-
----
-
-### 🧠 DocuMind — AI Document Intelligence Platform
-**Tech Stack:** Spring Boot · React · MongoDB · AWS S3 · Kafka · Claude API · FAISS · Apache Tika · Kubernetes · Docker
-
-🔗 [GitHub Repo](https://github.com/kneha07/DocuMind-AI-Document-Intelligence-Platform)
-
-ctrl+F finds words. **DocuMind finds meaning.**
-
-An AI-powered document intelligence platform that lets you query your entire document library using natural language — powered by RAG, FAISS vector search, and Claude AI.
-
-**Key Highlights:**
-- 🔍 **85% NLP semantic similarity match** via RAG + FAISS vector indexing
-- 🤖 **Claude API** for keyword extraction, summarization & document Q&A
-- 📄 **Multi-format support** — PDF, DOCX, images via Apache Tika
-- ⚡ **Real-time Kafka pipeline** for event-driven document ingestion
-- 🔒 **AWS S3** with AES-256 encryption + JWT authentication
-- 🚀 **Kubernetes deployment** with Docker + GitHub Actions CI/CD
-
-```
-Upload → Tika extracts text
-       → Kafka processes pipeline
-       → Claude extracts keywords
-       → FAISS indexes vectors
-       → MongoDB stores metadata
-       ↓
-Query  → FAISS similarity search
-       → Claude generates answer
-       → React displays results
-```
+- 🔐 **Encrypted end to end** — raw telemetry, robot IDs, and per-robot risk stay hidden from the AI vendor and the insurer
+- 📊 **One fleet-level number for the insurer** — the Fleet Risk Index, and nothing about any single robot
+- ⚡ **Matches plaintext** — real Fog™ runs with max logit drift ~1e-7 vs the plaintext twin, scoring 32,768 robots in 3.2s
 
 ---
 
