@@ -91,40 +91,6 @@ Rajiv Gandhi Proudyogiki Vishwavidyalaya, India
 
 ---
 
-### 🏥 MedBridge — AI Prior Authorization Agent | Hackathon 1st Place Winner
-**Tech Stack:** FastAPI · Python 3.11 · Groq (LLaMA 3.3-70B) · React · Vite · EDI 278
-
-🔗 [GitHub Repo](https://github.com/kneha07/MedBridge-AI-Prior-Authorization-Agent)
-
-🏆 **1st Place Winner** — AI Agents Hackathon, hosted by OSS4AI in collaboration with Beta Fund and Gravitational Ventures. Built solo in 36 hours.
-
-An AI agent that automates healthcare prior authorization end-to-end — scanning payer policies, analyzing medical records, submitting via EDI 278, and auto-drafting appeals on denial. Built to attack the **$19.7B annual administrative burden** U.S. healthcare carries for a process that still runs on fax machines.
-
-**Key Highlights:**
-- 🤖 **Real agentic tool-use loop** — the LLM decides which tool to call next, observes the result, and continues until the workflow completes (no hardcoded sequences)
-- 🔄 **6-tool end-to-end workflow** — policy scanning → medical record analysis → form filling (96% completeness) → EDI 278 submission → status tracking → auto-appeal drafting
-- 📝 **Denial auto-appeal** — reads the denial code, pulls supporting clinical evidence, and generates a CMS-compliant appeal letter in seconds (a 2–3 day manual process compressed to real time)
-- 🏥 **HIPAA-aware, CMS 2026 compliant** across 5 payers — Aetna, BCBS, UHC, Cigna, Humana — covering ~60% of the U.S. insured population
-- ⚡ Built and shipped solo in 36 hours, from problem framing to a working demo
-
-> 💬 *"Tackles a massive, well-defined problem with genuine agentic design... the denial → auto-appeal flow demonstrates product thinking beyond the happy path."* — Hackathon Judge
-
-```
-React Frontend (Vite)
-        ↓ HTTP + polling
-FastAPI Backend
-        ↓
-Agentic Runner (Groq · LLaMA 3.3-70B)
-   LLM → tool_use → observe → repeat
-        ↓
-Healthcare Vertical (6 tools)
-   EDI 278 · CMS 2026 · HIPAA-aware
-```
-
----
-
----
-
 ### 🔥 Pilot Light — Voice AI Incident Response Agent | Hackathon 1st Place Winner
 **Tech Stack:** Amazon Nova 2 Sonic · Amazon Connect · AWS Lambda · SSM · Box AI · FastAPI
 
@@ -139,9 +105,12 @@ Always on. Ignites when production breaks. Pilot Light phones the on-call engine
 - ✅ **Safe by design** — only allowlisted fixes run, and only after a spoken "confirm"
 - 🗂️ **Audited end to end** — transcript, timeline, and postmortem are recorded in Box, with the fix opened as a GitHub pull request
 
+
 ---
 
 ### 🛡️ Pre-Mortem — Change Control for AI Agents on Telecom Networks | Hackathon 3rd Prize Winner
+
+🔗 [GitHub Repo](https://github.com/johnyuencm/preMORTEM)
 
 🏆 **3rd Prize Winner** — Breaking Barriers Hackathon @ FYUZ26 (AWS × FYUZ 2026), with Team 32 (Northeastern University)
 
@@ -149,10 +118,26 @@ Change control for AI agents on telecom networks: digital-twin testing, default-
 
 ---
 
+### 🏥 MedBridge — AI Prior Authorization Agent | Hackathon 1st Place Winner
+**Tech Stack:** React · Vite · FastAPI · Python · ChromaDB RAG · Amazon Bedrock · SQLite
+
+🔗 [GitHub Repo](https://github.com/kneha07/MedBridge-AI-LLM)
+
+🏆 **1st Place Winner** — AI Agents Hackathon, hosted by OSS4AI in collaboration with Beta Fund and Gravitational Ventures. Built solo; this repository extends that prototype as a course project (INFO 7375, Northeastern).
+
+Prior authorization drafted in minutes, with cited policy evidence. A person approves before anything is sent. MedBridge reads the payer's own published policies, checks the patient's record against them, and drafts the request and, after a denial, an appeal — with the order of steps enforced in code, not only in the prompt.
+
+**Key Highlights:**
+- 📚 **RAG over payer policies** — every answer cites the correct policy source; 91% correct on new questions vs 38% for an LLM without RAG
+- ✅ **Human in the loop** — the agent cannot submit anything without a human reviewer, who sees the cited policy passages
+- 📝 **Denial appeals** — drafts appeals grounded in similar past cases and clinical evidence
+
+---
+
 ### 🤖 FleetGuard — encrypted predictive maintenance for robot fleets | Hackathon 1st Place Winner
 **Tech Stack:** OpenFHE (CKKS) · Niobium Fog™ FPGA · Python
 
-🔗 [GitHub Repo](https://github.com/alwin-eldhose/niobium-hackathon-app)
+🔗 [GitHub Repo](https://github.com/kneha07/niobium-hackathon-app)
 
 🏆 **1st Place Winner** — Niobium × Redapt Encrypted Compute Hackathon
 
@@ -162,6 +147,7 @@ An AI vendor predicts which robots will fail, without ever seeing the fleet's da
 - 🔐 **Encrypted end to end** — raw telemetry, robot IDs, and per-robot risk stay hidden from the AI vendor and the insurer
 - 📊 **One fleet-level number for the insurer** — the Fleet Risk Index, and nothing about any single robot
 - ⚡ **Matches plaintext** — real Fog™ runs with max logit drift ~1e-7 vs the plaintext twin, scoring 32,768 robots in 3.2s
+
 
 ---
 
